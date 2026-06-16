@@ -1,0 +1,23 @@
+{
+  "name": "remote-app",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3001",
+    "build": "vite build",
+    "preview": "vite preview --port 3001"
+  },
+  "dependencies": {
+    "shared-toolkit": "workspace:*",
+    "shared-hooks": "workspace:*",
+    "shared-domain": "workspace:*",
+    "shared-widgets": "workspace:*",
+    "shared-shell": "workspace:*"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "https://pkg.pr.new/@module-federation/vite@819",
+    "@module-federation/enhanced": "2.5.1",
+    "vite": "^8.0.0"
+  }
+}

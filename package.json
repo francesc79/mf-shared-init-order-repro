@@ -1,0 +1,11 @@
+{
+  "name": "mf-shared-init-order-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproduction of a Module Federation (vite) shared-singleton initialization-order failure with an ACYCLIC shared graph.",
+  "scripts": {
+    "build": "pnpm --filter remote-app run build && pnpm --filter host-app run build",
+    "preview": "pnpm --parallel --filter host-app --filter remote-app run preview"
+  }
+}
